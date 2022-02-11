@@ -11,13 +11,13 @@
 ## Reparto de trabajo (issues abiertos) 🤝🤝
    Hemos dividido cada apartado de la documentación en un issue y los hemos asignado al miembro correspondiente.
    
-   <ul>
-   <li>Lucía García Sopeña (uo271080): Apartados 4 y 5. </li>
-   <li>Sergio Salgueiro Monforte (uo276843): Apartados 6 y 7</li>
-   <li>Héctor Lavandeira Fernández (uo277303): Apartados 8,9 y 10</li>
-   <li>Juan Domínguez Álvarez (uo277646): Apartados 11 y 12</li>
-   <li>Maria Gonzalez Otero (uo270235): Apartados 1,2 y 3 </li>
-  </ul>
+   
+* Lucía García Sopeña (uo271080): Apartados [4](https://github.com/Arquisoft/dede_es1b/issues/7) y [5](https://github.com/Arquisoft/dede_es1b/issues/8). 
+* Sergio Salgueiro Monforte (uo276843): Apartados 6 y 7
+* Héctor Lavandeira Fernández (uo277303): Apartados 8, 9 y 10
+* Juan Domínguez Álvarez (uo277646): Apartados 11 y 12
+* Maria González Otero (uo270235): Apartados 1,2 y 3 
+  
   
   Añadir rama develop y arreglar documentos readme: Lucía García Sopeña
 
