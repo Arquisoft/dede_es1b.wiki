@@ -19,9 +19,9 @@
 * Maria González Otero (uo270235): Apartados [1](https://github.com/Arquisoft/dede_es1b/issues/4),[2](https://github.com/Arquisoft/dede_es1b/issues/5) y [3](https://github.com/Arquisoft/dede_es1b/issues/6)
   
   
-  Añadir rama develop y arreglar documentos readme: Lucía García Sopeña
+  Añadir rama [develop](https://github.com/Arquisoft/dede_es1b/issues/18) y arreglar documentos [ReadMe](https://github.com/Arquisoft/dede_es1b/issues/19): Lucía García Sopeña
 
-  Todos los miembros deberán ir aprendiendo los lenguajes que usaremos en el proyecto (TypeScript, React y SOLID).
+  Todos los miembros deberán ir aprendiendo los lenguajes que usaremos en el proyecto [(TypeScript, React y SOLID)](https://github.com/Arquisoft/dede_es1b/issues/21).
    
 
 ## Revisión de estado de tareas en reuniones anteriores ☑
