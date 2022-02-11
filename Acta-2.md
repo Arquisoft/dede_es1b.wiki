@@ -10,15 +10,18 @@
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
    Hemos dividido cada apartado de la documentación en un issue y los hemos asignado al miembro correspondiente.
-  
+   
    <ul>
-  <li>Lucía García Sopeña (uo271080)</li>: Apartados [4](https://github.com/Arquisoft/dede_es1b/issues/7) y 5.
-  <li>Sergio Salgueiro Monforte (uo276843)</li>: Apartados 6 y 7
-  <li>Héctor Lavandeira Fernández (uo277303)</li>: Apartados 8,9 y 10
-  <li>Juan Domínguez Álvarez (uo277646)</li>: Apartados 11 y 12
-  <li>Maria Gonzalez Otero (uo270235)</li>: Apartados 1,2 y 3
+   <li>Lucía García Sopeña (uo271080)</li>: Apartados 4 y 5. 
+   <li>Sergio Salgueiro Monforte (uo276843)</li>: Apartados 6 y 7
+   <li>Héctor Lavandeira Fernández (uo277303)</li>: Apartados 8,9 y 10
+   <li>Juan Domínguez Álvarez (uo277646)</li>: Apartados 11 y 12
+   <li>Maria Gonzalez Otero (uo270235)</li>: Apartados 1,2 y 3
   </ul>
+  
+  Añadir rama develop y arreglar documentos readme: Lucía García Sopeña
 
+  Todos los miembros deberán ir aprendiendo los lenguajes que usaremos en el proyecto (TypeScript, React y SOLID).
    
 
 ## Revisión de estado de tareas en reuniones anteriores ☑
