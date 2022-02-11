@@ -12,7 +12,7 @@
    Hemos dividido cada apartado de la documentación en un issue y los hemos asignado al miembro correspondiente.
    
    <ul>
-   <li>Lucía García Sopeña (uo271080): Apartados 4 y 5. </li>
+   <li>Lucía García Sopeña (uo271080): Apartados 4 [ReadMe]( https://github.com/Arquisoft/dede_es1b/issues/2#issue-1123013040)y 5. </li>
    <li>Sergio Salgueiro Monforte (uo276843): Apartados 6 y 7</li>
    <li>Héctor Lavandeira Fernández (uo277303): Apartados 8,9 y 10</li>
    <li>Juan Domínguez Álvarez (uo277646): Apartados 11 y 12</li>
