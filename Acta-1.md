@@ -18,4 +18,4 @@
   
 ## Breve descripción decisiones tomadas
    Se empezarán a tomar decisiones a partir de la siguiente Reunión, una vez entendido el proyecto.
-[10](https://github.com/Arquisoft/dede_es1b/issues/15)
+
