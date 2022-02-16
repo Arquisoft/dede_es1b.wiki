@@ -28,3 +28,9 @@
 ## Breve descripción decisiones tomadas
    Lo primero, hemos decido los productos que venderemos en nuestra tienda online. Será una tienda de productos asturianos. 
    También hemos decidido repartir las tareas de frontend y backend. 
+   Hemos creado diferentes tablero kanban agrupando los issues relacionados:
+
+1. Tablero Aprendizaje
+2. Tablero Documentación
+3. Tablero Backend
+4. Tablero Frontend
