@@ -14,12 +14,11 @@
 *    Backend: Sergio Salgueiro Monforte (uo276843), Juan Domínguez Álvarez (uo277646) y Maria González Otero (uo270235)
 
    Reparto apartados documentación:
-*    Lucía García Sopeña (uo271080): 8 y 10
-*    Sergio Salgueiro Monforte (uo276843): 1
-*    Héctor Lavandeira Fernández (uo277303): 2
-*    Juan Domínguez Álvarez (uo277646): 3
-*    Maria González Otero (uo270235): 4
-
+*    Lucía García Sopeña (uo271080): [8](https://github.com/Arquisoft/dede_es1b/issues/13) y [10](https://github.com/Arquisoft/dede_es1b/issues/15)
+*    Sergio Salgueiro Monforte (uo276843): [1](https://github.com/Arquisoft/dede_es1b/issues/4)
+*    Héctor Lavandeira Fernández (uo277303): [2](https://github.com/Arquisoft/dede_es1b/issues/5)
+*    Juan Domínguez Álvarez (uo277646): [3](https://github.com/Arquisoft/dede_es1b/issues/6)
+*    Maria González Otero (uo270235): [4](https://github.com/Arquisoft/dede_es1b/issues/7)
 
 ## Revisión de estado de tareas en reuniones anteriores ☑
    Hemos corregido los archivos readme, visto el video de los diagramas y el ejemplo de arc42 de las bicicletas. Y también hemos creado la rama develop.
@@ -30,7 +29,7 @@
    También hemos decidido repartir las tareas de frontend y backend. 
    Hemos creado diferentes tablero kanban agrupando los issues relacionados:
 
-1. Tablero Aprendizaje
-2. Tablero Documentación
-3. Tablero Backend
-4. Tablero Frontend
+1. [Tablero Aprendizaje](https://github.com/Arquisoft/dede_es1b/projects/6)
+2. [Tablero Documentación](https://github.com/Arquisoft/dede_es1b/projects/2)
+3. [Tablero Backend](https://github.com/Arquisoft/dede_es1b/projects/3)
+4. [Tablero Frontend](https://github.com/Arquisoft/dede_es1b/projects/4)
