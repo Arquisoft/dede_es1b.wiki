@@ -1,5 +1,5 @@
 ## Fecha 📅📅 
-  (Martes 11 de febrero 2022)
+  (Viernes 11 de febrero 2022)
 
 ## Lista de participantes 👥👥
 *    Lucía García Sopeña (uo271080)
