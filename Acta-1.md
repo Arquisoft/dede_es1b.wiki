@@ -12,7 +12,7 @@
    Debido a que fue la primera Reunión aun no asignamos trabajos a cada participante.
    La tarea de cada miembro será comprender el proyecto y los lenguajes que usaremos.
 
-## Revisión de estado de tareas en reuniones anteriores ☑
+## Revisión de estado de tareas en reuniones anteriores ☑☑
    Completamos y cerramos el issue de modificar el 
   [ReadMe]( https://github.com/Arquisoft/dede_es1b/issues/2#issue-1123013040)
   
