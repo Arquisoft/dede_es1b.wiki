@@ -16,6 +16,6 @@
    Completamos y cerramos el issue de modificar el 
   [ReadMe]( https://github.com/Arquisoft/dede_es1b/issues/2#issue-1123013040)
   
-## Breve descripción decisiones tomadas
+## Breve descripción decisiones tomadas ⚖️⚖️
    Se empezarán a tomar decisiones a partir de la siguiente Reunión, una vez entendido el proyecto.
 
