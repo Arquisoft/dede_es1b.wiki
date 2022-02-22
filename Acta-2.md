@@ -27,6 +27,6 @@
 ## Revisión de estado de tareas en reuniones anteriores ☑
    Revisamos el [Readme](https://github.com/Arquisoft/dede_es1b/blob/master/README.md) y creamos un tablero [Kanban](https://github.com/Arquisoft/dede_es1b/projects/1). 
   
-## Breve descripción decisiones tomadas
+## Breve descripción decisiones tomadas ⚖️⚖️
    Hemos decidido redactar la documentación en inglés para darle más profesionalidad a pesar de su mayor complejidad.
    Como entorno para la base de datos hemos elegido hsqldeveloper porque es portable y todos los miembros lo conocen.
