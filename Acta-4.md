@@ -9,8 +9,8 @@
 *    Maria González Otero (uo270235)
 
 
-## Revisión de estado de tareas en reuniones anteriores ☑
+## Revisión de estado de tareas en reuniones anteriores ☑☑
    Hemos revisado la documentación. 
 
-## Breve descripción decisiones tomadas
+## Breve descripción decisiones tomadas ⚖️⚖️
    Hemos decidido cambiar el sistema gestor de la base de datos y usar MongoDB, porque el anterior que teniamos no es el más óptimo.
