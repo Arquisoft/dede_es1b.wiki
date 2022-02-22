@@ -24,7 +24,7 @@
    Hemos corregido los archivos readme, visto el video de los diagramas y el ejemplo de arc42 de las bicicletas. Y también hemos creado la rama develop.
    Hemos reorganizado el reparto de los apartados de documentación al no haber avanzado suficiente en el proyecto para realizar algunos.
    
-## Breve descripción decisiones tomadas
+## Breve descripción decisiones tomadas ⚖️⚖️
    Lo primero, hemos decido los productos que venderemos en nuestra tienda online. Será una tienda de productos asturianos. 
    También hemos decidido repartir las tareas de frontend y backend. 
    Hemos creado diferentes tablero kanban agrupando los issues relacionados:
