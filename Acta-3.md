@@ -20,7 +20,7 @@
 *    Juan Domínguez Álvarez (uo277646): [3](https://github.com/Arquisoft/dede_es1b/issues/6)
 *    Maria González Otero (uo270235): [4](https://github.com/Arquisoft/dede_es1b/issues/7)
 
-## Revisión de estado de tareas en reuniones anteriores ☑
+## Revisión de estado de tareas en reuniones anteriores ☑☑
    Hemos corregido los archivos readme, visto el video de los diagramas y el ejemplo de arc42 de las bicicletas. Y también hemos creado la rama develop.
    Hemos reorganizado el reparto de los apartados de documentación al no haber avanzado suficiente en el proyecto para realizar algunos.
    
