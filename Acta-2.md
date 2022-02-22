@@ -24,7 +24,7 @@
   Todos los miembros deberán ir aprendiendo los lenguajes que usaremos en el proyecto [(TypeScript, React y SOLID)](https://github.com/Arquisoft/dede_es1b/issues/21).
    
 
-## Revisión de estado de tareas en reuniones anteriores ☑
+## Revisión de estado de tareas en reuniones anteriores ☑☑
    Revisamos el [Readme](https://github.com/Arquisoft/dede_es1b/blob/master/README.md) y creamos un tablero [Kanban](https://github.com/Arquisoft/dede_es1b/projects/1). 
   
 ## Breve descripción decisiones tomadas ⚖️⚖️
