@@ -1,1 +1,14 @@
-Welcome to the dede_es1b wiki!
+Bienvenidos a la wiki de dede_es1b
+
+## Lista de participantes 👥👥
+*    Lucía García Sopeña (uo271080)
+*    Sergio Salgueiro Monforte (uo276843)
+*    Héctor Lavandeira Fernández (uo277303)
+*    Juan Domínguez Álvarez (uo277646)
+*    Maria González Otero (uo270235)
+
+## Actas 📖📖
+* [Acta 1](https://github.com/Arquisoft/dede_es1b/wiki/Acta-1)
+* [Acta 2](https://github.com/Arquisoft/dede_es1b/wiki/Acta-2)
+* [Acta 3](https://github.com/Arquisoft/dede_es1b/wiki/Acta-3)
+* [Acta 4](https://github.com/Arquisoft/dede_es1b/wiki/Acta-4)
