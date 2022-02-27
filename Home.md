@@ -1,5 +1,6 @@
-Bienvenidos a la wiki de dede_es1b
-
+***
+# `Bienvenidos a la wiki de dede_es1b`
+***
 ## Lista de participantes 👥👥
 *    Lucía García Sopeña (uo271080)
 *    Sergio Salgueiro Monforte (uo276843)
