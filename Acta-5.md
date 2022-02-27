@@ -11,10 +11,10 @@
 ## Reparto de trabajo (issues abiertos) 🤝🤝
  
    Reparto apartados documentación:
-*    Lucía García Sopeña (uo271080) y María González Otero: [8](https://github.com/Arquisoft/dede_es1b/issues/13) 
+*    Lucía García Sopeña (uo271080) y María González Otero: 7
 *    Sergio Salgueiro Monforte (uo276843): 11
 *    Héctor Lavandeira Fernández (uo277303): 9
-*    Juan Domínguez Álvarez (uo277646): [3](https://github.com/Arquisoft/dede_es1b/issues/6)
+*    Juan Domínguez Álvarez (uo277646): 12
 
 ## Revisión de estado de tareas en reuniones anteriores ☑☑
    Revisamos las correcciones de la documentación. 
