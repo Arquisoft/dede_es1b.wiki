@@ -14,3 +14,4 @@
 * [Acta 3](https://github.com/Arquisoft/dede_es1b/wiki/Acta-3)
 * [Acta 4](https://github.com/Arquisoft/dede_es1b/wiki/Acta-4)
 * [Acta 5](https://github.com/Arquisoft/dede_es1b/wiki/Acta-5)
+* [Acta 6](https://github.com/Arquisoft/dede_es1b/wiki/Acta-6)
