@@ -10,8 +10,8 @@
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
    Reparto de frontend y backend:
-*    Frontend: Lucía García Sopeña (uo271080) y Héctor Lavandeira Fernández (uo277303)
-*    Backend: Sergio Salgueiro Monforte (uo276843), Juan Domínguez Álvarez (uo277646) y Maria González Otero (uo270235)
+*    Frontend: Lucía García Sopeña (uo271080), Héctor Lavandeira Fernández (uo277303) y Maria González Otero (uo270235)
+*    Backend: Sergio Salgueiro Monforte (uo276843), Juan Domínguez Álvarez (uo277646) 
 
    Reparto apartados documentación:
 *    Lucía García Sopeña (uo271080): [8](https://github.com/Arquisoft/dede_es1b/issues/13) y [10](https://github.com/Arquisoft/dede_es1b/issues/15)
