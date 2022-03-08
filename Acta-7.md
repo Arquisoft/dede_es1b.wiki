@@ -18,4 +18,9 @@
    2. Acabamos los bocetos de las ventanas
 
 ## Breve descripción decisiones tomadas ⚖️⚖️
-   La primera versión solo contemplará inicio de sesión y registro como cliente, ver lista de productos a la venta(productos añadidos por defecto) y poder añadir o borrar los productos del carrito
+   La primera versión solo contemplará inicio de sesión y registro como cliente, ver lista de productos a la venta(productos añadidos por defecto) y poder añadir o borrar los productos del carrito y no contemplaremos ningún tipo de excepción a la hora de introducir datos
+
+### Decisiones para backend:
+* La tabla productos tendrá los atributos de nombre y descripción.
+* La tabla clientes tendrá nombre, apellidos , dni, dirección y código postal.
+* La tabla carrito tendrá idcarrito, idcliente, idproducto y fecha que se añadió el producto al carrito.
