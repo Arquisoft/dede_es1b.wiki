@@ -25,3 +25,4 @@
    2. Guardar imágenes de productos en un repositorio
    3. Mejorar visualización de productos
    4. Mejorar funcionalidad mediante alertas
+   5. Realizar cambios en la base de datos para que se adecuen a las nuevas funcionalidades(administrados , productos comprados ...)
