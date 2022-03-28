@@ -21,10 +21,5 @@ Se añadirán los siguientes elementos al frontend:
    3. Filtrado de productos por categoría: La página de inicio tendrá distintos botones para filtrar productos por categoría
    4. Botón de ayuda con preguntas frecuentes para ayudar a los usuarios
    5. Slider con imágenes de productos destacados en la página de inicio. 
-      Las categorías serán:
-          * Alimentación
-          * Decoración
-          * Ropa
-          * Guías
-          * Souvenirs
+      Las categorías serán: Alimentación, Decoración, Ropa, Guías, Souvenirs
    6. Buscador: Filtrará productos por el nombre y/o descripción de los productos
