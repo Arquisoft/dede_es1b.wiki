@@ -12,6 +12,7 @@
    *  Sergio y Juan: Rol de administrador y token de usuarios en la base de datos
    *  Lucía y María: Catálogo de productos y página de cada producto con sus detalles
    *  Héctor: Carrito de productos
+   *  Cada uno actualizará los apartados de la documentación que realizó
   
 ## Revisión de estado de tareas en reuniones anteriores ☑☑
    1. Revisamos el funcionamiento de la barra de navegación
