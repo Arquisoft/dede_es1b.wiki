@@ -10,10 +10,10 @@
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
    *  Héctor Lavandeira: Repositorio de imágenes y ventana de pago
-   *  Sergio Salgueiro: Pruebas de test , documentación y despliegue
-   *  Juan Domínguez: API de geolocalización, gastos de envío y dirección de los usuarios
+   *  Sergio Salgueiro: [pruebas de test](https://github.com/Arquisoft/dede_es1b/issues/161) , [documentación](https://github.com/Arquisoft/dede_es1b/issues/162) y [despliegue](https://github.com/Arquisoft/dede_es1b/issues/149)
+   *  Juan Domínguez: [API de geolocalización, gastos de envío y dirección de los usuarios](https://github.com/Arquisoft/dede_es1b/issues/159)
    *  Lucía García: Añadir y filtrar productos
-   *  María González: Pods
+   *  María González: [pods](https://github.com/Arquisoft/dede_es1b/issues/160)
 
 ## Breve descripción decisiones tomadas ⚖️⚖️
    1. Pondremos en común las tareas realizadas la semana siguiente a esta reunión
