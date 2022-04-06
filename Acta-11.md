@@ -9,10 +9,10 @@
 *    Maria González Otero (uo270235)
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
-   *  Héctor Lavandeira: Repositorio de imágenes y ventana de pago
+   *  Héctor Lavandeira: [Repositorio de imágenes](https://github.com/Arquisoft/dede_es1b/issues/101) y [ventana de pago](https://github.com/Arquisoft/dede_es1b/issues/163)
    *  Sergio Salgueiro: [pruebas de test](https://github.com/Arquisoft/dede_es1b/issues/161) , [documentación](https://github.com/Arquisoft/dede_es1b/issues/162) y [despliegue](https://github.com/Arquisoft/dede_es1b/issues/149)
    *  Juan Domínguez: [API de geolocalización, gastos de envío y dirección de los usuarios](https://github.com/Arquisoft/dede_es1b/issues/159)
-   *  Lucía García: Añadir y filtrar productos
+   *  Lucía García: [Añadir y filtrar productos](https://github.com/Arquisoft/dede_es1b/issues/103)
    *  María González: [pods](https://github.com/Arquisoft/dede_es1b/issues/160)
 
 ## Breve descripción decisiones tomadas ⚖️⚖️
