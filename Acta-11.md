@@ -10,7 +10,7 @@
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
    *  Héctor Lavandeira: Repositorio de imágenes y ventana de pago
-   *  Sergio Salgueiro: Pruebas de test y documentación
+   *  Sergio Salgueiro: Pruebas de test , documentación y despliegue
    *  Juan Domínguez: API de geolocalización, gastos de envío y dirección de los usuarios
    *  Lucía García: Añadir y filtrar productos
    *  María González: Pods
