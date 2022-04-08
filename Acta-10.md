@@ -9,10 +9,10 @@
 *    Maria González Otero (uo270235)
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
-   *  Sergio y Juan: Rol de administrador y token de usuarios en la base de datos
-   *  Lucía y María: Catálogo de productos y página de cada producto con sus detalles
-   *  Héctor: Carrito de productos
-   *  Cada uno actualizará los apartados de la documentación que realizó
+   *  Sergio y Juan: [Rol de administrador](https://github.com/Arquisoft/dede_es1b/issues/111) y [token de usuarios en la base de datos](https://github.com/Arquisoft/dede_es1b/issues/116)
+   *  Lucía y María: [Catálogo de productos](https://github.com/Arquisoft/dede_es1b/issues/122) y [página de cada producto con sus detalles](https://github.com/Arquisoft/dede_es1b/issues/146)
+   *  Héctor: [Carrito de productos](https://github.com/Arquisoft/dede_es1b/issues/94)
+   *  [Cada uno actualizará los apartados de la documentación que realizó](https://github.com/Arquisoft/dede_es1b/issues/162)
   
 ## Revisión de estado de tareas en reuniones anteriores ☑☑
    1. Revisamos el funcionamiento de la barra de navegación
