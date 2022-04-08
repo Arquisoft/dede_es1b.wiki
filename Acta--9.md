@@ -9,10 +9,10 @@
 *    Maria González Otero (uo270235)
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
-   * Botón de login (Lucía García)
-   * Botón de carrito (Héctor Lavandeira)
-   * Slider con imágenes (Héctor Lavandeira)
-   * Botón de ayuda (Maria González)
+   * [Botón de login](https://github.com/Arquisoft/dede_es1b/issues/65) (Lucía García)
+   * [Botón de carrito ](https://github.com/Arquisoft/dede_es1b/issues/119)(Héctor Lavandeira)
+   * [Slider con imágenes](https://github.com/Arquisoft/dede_es1b/issues/118) (Héctor Lavandeira)
+   * [Botón de ayuda](https://github.com/Arquisoft/dede_es1b/issues/166) (Maria González)
 
 ## Breve descripción decisiones tomadas ⚖️⚖️
 Se añadirán los siguientes elementos al frontend:
