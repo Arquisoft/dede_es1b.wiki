@@ -19,11 +19,11 @@
 
 ## Revisión de estado de tareas en reuniones anteriores ☑☑
    Revisamos los apartados que hizo cada miembro del grupo asignados en la Reunión anterior:
-    1. Los tests del backend
-    2. La opción de añadir un nuevo producto como administrador
-    3. El registro de un usuario en solid
-    4. La ventana de pago  
-    5. Api de gastos de envio
+1. Los tests del backend
+2. La opción de añadir un nuevo producto como administrador
+3. El registro de un usuario en solid
+4. La ventana de pago  
+5. Api de gastos de envio
 
 
 ## Breve descripción decisiones tomadas ⚖️⚖️
