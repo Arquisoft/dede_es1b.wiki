@@ -10,12 +10,12 @@
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
 
-   *  Héctor Lavandeira: Adaptar el código al repositorio de imágenes
-   *  Juan Domínguez: Que el usuario pueda ver todos los pedidos que ha hecho 
-   *  Juan y Héctor: juntar ventana de pedidos con la api
-   *  Sergio Salgueiro: Tests webapp y release
-   *  Lucía García: Que el administrador pueda ver los pedidos de un usuario
-   *  María González: sacar información de los pods, una vez conectados con la aplicación.
+   *  Héctor Lavandeira: [Adaptar el código al repositorio de imágenes](https://github.com/Arquisoft/dede_es1b/issues/101)
+   *  Juan Domínguez: [Que el usuario pueda ver todos los pedidos que ha hecho](https://github.com/Arquisoft/dede_es1b/issues/173) 
+   *  Juan y Héctor: [juntar ventana de pedidos con la api](https://github.com/Arquisoft/dede_es1b/issues/174)
+   *  Sergio Salgueiro: [Tests webapp](https://github.com/Arquisoft/dede_es1b/issues/175) y [release](https://github.com/Arquisoft/dede_es1b/issues/169)
+   *  Lucía García: [Que el administrador pueda ver los pedidos de un usuario](https://github.com/Arquisoft/dede_es1b/issues/176)
+   *  María González: [sacar información de los pods, una vez conectados con la aplicación](https://github.com/Arquisoft/dede_es1b/issues/160).
 
 ## Revisión de estado de tareas en reuniones anteriores ☑☑
    Revisamos los apartados que hizo cada miembro del grupo asignados en la Reunión anterior:
