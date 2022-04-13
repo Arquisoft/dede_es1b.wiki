@@ -9,7 +9,7 @@
 *    Maria González Otero (uo270235)
 
 ## Actas 📖📖
-* [Acta 1](https://github.com/Arquisoft/dede_es1b/wiki/Acta-1)
+* [Acta 1](https://github.com/Arquisoft/dede_es1b/wiki/Acta-1 )
 * [Acta 2](https://github.com/Arquisoft/dede_es1b/wiki/Acta-2)
 * [Acta 3](https://github.com/Arquisoft/dede_es1b/wiki/Acta-3)
 * [Acta 4](https://github.com/Arquisoft/dede_es1b/wiki/Acta-4)
