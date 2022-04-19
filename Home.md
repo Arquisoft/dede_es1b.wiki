@@ -21,3 +21,4 @@
 * [Acta 10](https://github.com/Arquisoft/dede_es1b/wiki/Acta-10)
 * [Acta 11](https://github.com/Arquisoft/dede_es1b/wiki/Acta-11)
 * [Acta 12](https://github.com/Arquisoft/dede_es1b/wiki/Acta-12)
+* [Acta 13](https://github.com/Arquisoft/dede_es1b/wiki/Acta-13)
