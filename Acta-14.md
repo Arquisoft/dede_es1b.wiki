@@ -10,11 +10,11 @@
 
 ## Reparto de trabajo (issues abiertos) 🤝🤝
 
-   *  Héctor Lavandeira: Añadir producto usando repositorio de imágenes. Actualizar documentación (apartado 9).
-   *  Juan Domínguez: Actualizar documentación (apartados 4,6,8 y 10). Pruebas de carga
-   *  Sergio Salgueiro: Actualizar documentación (apartado 1 y 7). Actualizar tests de webapp
-   *  Lucía García: Acabar implementación administrador. Archivo readme. Pruebas end to end
-   *  María González: Actualizar documentación (apartado 5). Adaptar solid para realizar pedido.
+   *  Héctor Lavandeira: [Añadir producto usando repositorio de imágenes.](https://github.com/Arquisoft/dede_es1b/issues/215) [Actualizar documentación (apartado 9)](https://github.com/Arquisoft/dede_es1b/issues/194).
+   *  Juan Domínguez: [Actualizar documentación (apartados 4,6,8 y 10).](https://github.com/Arquisoft/dede_es1b/issues/194) [Pruebas de carga](https://github.com/Arquisoft/dede_es1b/issues/214)
+   *  Sergio Salgueiro: [Actualizar documentación (apartado 1 y 7)](https://github.com/Arquisoft/dede_es1b/issues/194). [Actualizar test de webapp](https://github.com/Arquisoft/dede_es1b/issues/193)
+   *  Lucía García: [Acabar implementación administrador](https://github.com/Arquisoft/dede_es1b/issues/176). Archivo readme. [Pruebas end to end](https://github.com/Arquisoft/dede_es1b/issues/213)
+   *  María González: [Actualizar documentación (apartado 5).](https://github.com/Arquisoft/dede_es1b/issues/194) [Adaptar solid para realizar pedido](https://github.com/Arquisoft/dede_es1b/issues/196).
 
 ## Revisión de estado de tareas en reuniones anteriores ☑☑
    Revisamos los apartados que hizo cada miembro del grupo asignados en la Reunión anterior:
